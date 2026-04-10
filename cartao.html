@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cartao.css">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <title>Pagamento em Cartãpo</title>
+</head>
+
+<body>
+    <div class="topo">
+        <button class="voltar">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+
+        <button id="btnTema">Modo escuro</button>
+    </div>
+
+    <div class="container">
+
+        <div class="preco">
+            <img src="assets/Logo.png" alt="logo" class="logo">
+
+            <h1>R$ 15,00</h1>
+        </div>
+
+        <div class="pagamento">
+            <h1>Pagamento em cartão</h1>
+
+            <div class="form">
+
+                <div class="campo">
+                    <label>Número do cartão:</label>
+                    <input type="number" placeholder="Digite o número do cartão" required>
+                </div>
+
+                <div class="campo">
+                    <label>Nome:</label>
+                    <input type="text" placeholder="Digite o nome de quem o cartão pertence" required>
+                </div>
+
+                <div class="linha">
+
+                    <div class="campo-lado">
+                        <label>CVC/CVV:</label>
+                        <input type="number" placeholder="Digite o CVC" required>
+                    </div>
+
+                    <div class="campo-lado">
+                        <label>Data de vencimento:</label>
+                        <input type="number" placeholder="MM/AA" required>
+                    </div>
+
+                </div>
+
+                <div class="btn">
+                    <button>Adicionar Cartão</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="cartao.js"></script>
+</body>
+
+</html>
